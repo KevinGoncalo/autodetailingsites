@@ -75,7 +75,7 @@
     "id": "contact",
     "group": "main",
     "q": "How do I reach you?",
-    "a": "Email [{{email}}](mailto:{{email}}) or use the [quote form](/contact/). We reply by email. This studio does not take project calls, and there is no phone number to book with."
+    "a": "Use the [quote form](/contact/). We reply by email. This studio does not take project calls, and there is no phone number or email address to book with."
   },
   {
     "id": "cancel-care",
@@ -183,6 +183,6 @@
     "id": "plan-required",
     "group": "guide",
     "q": "Do I have to keep paying every month?",
-    "a": "No. Pay for the build and launch. Edit the site yourself later if you want. The care plan is for detailers who would rather email small changes and have two Google Business Profile posts handled each month."
+    "a": "No. Pay for the build and launch. Edit the site yourself later if you want. The care plan is for detailers who would rather send small changes through the quote form and have two Google Business Profile posts handled each month."
   }
 ]
