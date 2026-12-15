@@ -1,0 +1,133 @@
+{
+  "brand": "Auto Detailing Sites",
+  "domain": "https://autodetailingsites.com",
+  "email": "hello@autodetailingsites.com",
+  "instagram": "https://www.instagram.com/autodetailingsites",
+  "instagramHandle": "@autodetailingsites",
+  "year": 2026,
+  "updated": "2026-12-15",
+  "updatedLabel": "December 15, 2026",
+  "prices": {
+    "starter": {
+      "id": "starter",
+      "name": "Starter",
+      "amount": 399,
+      "short": "One page",
+      "for": "A single page for a mobile detailer, or a shop with one clear offer.",
+      "includes": [
+        "One page",
+        "Services and service area",
+        "Photo gallery",
+        "Quote form",
+        "Click-to-call button for your customers",
+        "Basic SEO: page title, meta description, a clear heading, and image alt text"
+      ]
+    },
+    "pro": {
+      "id": "pro",
+      "name": "Pro",
+      "amount": 799,
+      "short": "Up to 6 pages",
+      "for": "A detailer who wants each main service on its own page.",
+      "includes": [
+        "Up to 6 pages",
+        "Separate service pages",
+        "Gallery, about, and contact pages",
+        "SEO title and meta description on every page",
+        "LocalBusiness schema for a detailing business",
+        "Sitemap",
+        "Google Business Profile setup help",
+        "Quote form and click-to-call, using your number"
+      ]
+    },
+    "premium": {
+      "id": "premium",
+      "name": "Premium",
+      "amount": 1199,
+      "short": "Up to 15 pages",
+      "for": "A business that serves several towns and wants those places on the site.",
+      "includes": [
+        "Up to 15 pages",
+        "City or service-area pages for places you actually serve",
+        "FAQ pages",
+        "Search Console setup",
+        "A launch checklist",
+        "Everything in Pro"
+      ]
+    },
+    "care": {
+      "id": "care",
+      "name": "Care plan",
+      "amount": 49,
+      "interval": "month",
+      "short": "Optional, monthly",
+      "for": "Optional. The site can launch without it.",
+      "includes": [
+        "Hosting help",
+        "Small text and photo edits",
+        "A check that forms and links still work",
+        "Two Google Business Profile posts a month"
+      ]
+    }
+  },
+  "compare": [
+    ["Pages", "1", "Up to 6", "Up to 15"],
+    ["Services, service area, gallery, and quote form", "Yes", "Yes", "Yes"],
+    ["Click-to-call for your customers", "Yes", "Yes", "Yes"],
+    ["Page title and meta description", "Yes", "Yes, on every page", "Yes, on every page"],
+    ["Separate service pages", "No", "Yes", "Yes"],
+    ["About and contact pages", "No", "Yes", "Yes"],
+    ["LocalBusiness schema and a sitemap", "No", "Yes", "Yes"],
+    ["Google Business Profile setup help", "No", "Yes", "Yes"],
+    ["City or service-area pages", "No", "No", "Yes"],
+    ["FAQ pages", "No", "No", "Yes"],
+    ["Search Console setup", "No", "No", "Yes"],
+    ["Launch checklist", "No", "No", "Yes"],
+    ["First draft within 7 days of complete materials", "Yes", "Yes", "Yes"],
+    ["One revision round", "Yes", "Yes", "Yes"]
+  ],
+  "nav": [
+    { "href": "/pricing/", "label": "Pricing" },
+    { "href": "/examples/", "label": "Examples" },
+    { "href": "/how-it-works/", "label": "How it works" },
+    { "href": "/guides/", "label": "Guides" },
+    { "href": "/faq/", "label": "FAQ" }
+  ],
+  "guides": [
+    {
+      "href": "/guides/website-for-auto-detailing-business/",
+      "label": "Website for an auto detailing business",
+      "summary": "What the site is for, what belongs on the first screen, and when one page is enough."
+    },
+    {
+      "href": "/guides/more-detailing-customers-online/",
+      "label": "How to get more detailing customers online",
+      "summary": "What to fix first on Google, on the site, and in the way you ask for reviews."
+    },
+    {
+      "href": "/guides/google-business-profile-for-detailers/",
+      "label": "Google Business Profile for detailers",
+      "summary": "Categories, service area, photos, and how the profile should match the website."
+    },
+    {
+      "href": "/guides/what-a-detailing-website-should-include/",
+      "label": "What makes a good detailing website",
+      "summary": "A plain checklist of what a customer needs on day one, what to add later, and what to leave off."
+    },
+    {
+      "href": "/guides/detailing-website-cost/",
+      "label": "How much a detailing website costs",
+      "summary": "What changes the price, what our builds cost, and what is not included."
+    },
+    {
+      "href": "/mobile-detailing-websites/",
+      "label": "Websites for mobile detailers",
+      "summary": "Service area, town pages, a quote that asks where the job is, and what belongs on the site."
+    },
+    {
+      "href": "/best-website-for-auto-detailers/",
+      "label": "Best website for auto detailers",
+      "summary": "Wix, Squarespace, and booking-app sites compared with a done-for-you detailing site."
+    }
+  ]
+}

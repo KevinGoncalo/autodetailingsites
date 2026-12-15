@@ -1,0 +1,72 @@
+<template data-page>
+{
+  "path": "/examples/",
+  "order": 3,
+  "title": "Best Car Detailing Websites | Auto Detailing Sites",
+  "description": "Best car detailing websites put the work and the next step on the first screen. SEI Auto Detailing is the client site. The other screenshots are samples, not clients.",
+  "cta": true,
+  "crumbs": [
+    { "href": "/", "label": "Home" },
+    { "href": "/examples/", "label": "Examples" }
+  ]
+}
+</template>
+
+<section class="page-intro">
+  <div class="wrap">
+    {{crumbs}}
+    <p class="mono-label">02 / Work</p>
+    <h1>Best car detailing websites put the work up front.</h1>
+    <p class="lede">The best car detailing websites show the job, the area, and how to ask for a quote. SEI Auto Detailing is the client site on this page. The three screenshots under it are samples we laid out so you can see the shape of each package. They are not clients and not live businesses.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <p class="flag-solid">Client site</p>
+    <h2>SEI Auto Detailing</h2>
+    <div class="stage">
+      <div class="device-laptop">
+        <picture>
+          <source srcset="/assets/sei-og-image-720.webp" type="image/webp">
+          <img src="/assets/sei-og-image.jpg" width="1280" height="800" alt="Desktop view of the SEI Auto Detailing website, with the full headline Professional Auto Detailing in Warwick, RI." loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div>
+        <div class="device-phone phone-cap">
+          <picture>
+            <source srcset="/assets/sei-site-mobile-420.webp" type="image/webp">
+            <img src="/assets/sei-site-mobile.jpeg" width="420" height="909" alt="Phone view of the SEI Auto Detailing website, with the full headline Professional Auto Detailing in Warwick, RI." loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <p>Warwick, Rhode Island. Interior and exterior detailing, with a quote path and a way to call the business.</p>
+        <p><a href="https://www.seiautodetailing.com" target="_blank" rel="noopener noreferrer">seiautodetailing.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Sample demos</h2>
+    <p>Each image is a sample layout, marked sample on the image. They are not client sites.</p>
+    <div class="shot-grid">
+      <figure>
+        <p class="flag">Sample, not a client</p>
+        <img src="/assets/photos/sample-starter.webp" width="1100" height="700" alt="Sample screenshot of a one-page mobile detailing layout, labeled sample, not a client." loading="lazy" decoding="async">
+        <figcaption>Starter shape. One page: services, towns, photos, a quote form, and click-to-call. {{price.starter}}.</figcaption>
+      </figure>
+      <figure>
+        <p class="flag">Sample, not a client</p>
+        <img src="/assets/photos/sample-pro.webp" width="1100" height="700" alt="Sample screenshot of a six-page detailing layout with separate service links, labeled sample, not a client." loading="lazy" decoding="async">
+        <figcaption>Pro shape. Home plus service pages, gallery, and contact, within six pages. {{price.pro}}.</figcaption>
+      </figure>
+      <figure>
+        <p class="flag">Sample, not a client</p>
+        <img src="/assets/photos/sample-premium.webp" width="1100" height="700" alt="Sample screenshot of a detailing layout with placeholder town pages, labeled sample, not a client." loading="lazy" decoding="async">
+        <figcaption>Premium shape. Room for FAQ and town pages, up to 15. The town names on the sample are placeholders. {{price.premium}}.</figcaption>
+      </figure>
+    </div>
+    <p><a class="button" href="/pricing/">See pricing</a></p>
+  </div>
+</section>

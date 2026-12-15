@@ -1,0 +1,7 @@
+{
+  "name": "autodetailingsites",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
