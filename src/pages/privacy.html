@@ -1,0 +1,70 @@
+<template data-page>
+{
+  "path": "/privacy/",
+  "order": 13,
+  "title": "Privacy Policy | Auto Detailing Sites",
+  "description": "What Auto Detailing Sites collects through the quote form, how it is used, and how to reach the studio by email.",
+  "cta": false,
+  "crumbs": [
+    { "href": "/", "label": "Home" },
+    { "href": "/privacy/", "label": "Privacy" }
+  ]
+}
+</template>
+
+<article class="prose">
+  {{crumbs}}
+  <p class="kicker">Privacy</p>
+  <h1>Privacy policy</h1>
+  <p class="byline">Last updated {{updated}}</p>
+  <p>This page says what {{brand}} collects on this website and how to reach us. It is a plain-language policy, not a document prepared by a lawyer. If you need legal advice about your own business, ask a lawyer.</p>
+
+  <h2>Who we are</h2>
+  <p>{{brand}} is a small studio that builds websites for auto detailers. The site is {{domain}}. Contact is by email at <a href="mailto:{{email}}">{{email}}</a>, or by the quote form. We do not publish a phone number or a street address.</p>
+
+  <h2>Information you send</h2>
+  <p>If you use the quote form, we receive what you type:</p>
+  <ul>
+    <li>Name</li>
+    <li>Business name</li>
+    <li>Email address</li>
+    <li>Website address, if you include one</li>
+    <li>Town or service area, if you include one</li>
+    <li>The package you select</li>
+    <li>Whether you asked about the care plan</li>
+    <li>Your business phone, if you choose to add it for use on your own site</li>
+    <li>Anything you write in the message</li>
+  </ul>
+  <p>Please do not send passwords, payment card numbers, or a home address in the form.</p>
+
+  <h2>How the form is processed</h2>
+  <p>The form is handled by Netlify Forms, because the site is hosted on Netlify. Netlify stores the submission so we can read it and reply. Their processing is part of running the form. A hidden field is used to catch spam. Leave it blank.</p>
+
+  <h2>How we use it</h2>
+  <ul>
+    <li>To reply to your request</li>
+    <li>To prepare a website if you hire us</li>
+    <li>To keep a record of the project</li>
+    <li>To block spam and abuse</li>
+  </ul>
+  <p>We do not sell this information. We do not use your business phone to call you about the project. If you include that number, it is so we can put it on your site for your customers, and only if we are building that site.</p>
+
+  <h2>Analytics and advertising tags</h2>
+  <p>After you interact with a page, the site may load Google Analytics (measurement ID G-LGBZE8QP5E) and a Meta pixel (ID 973776965424046). Those tools can receive technical details such as the page you opened, a rough location derived from the connection, the browser, and the device. They set their own cookies. We use them to see which pages are visited. We do not require an account to read this site.</p>
+  <p>If you use a browser setting or an extension that blocks these tools, the pages still work.</p>
+
+  <h2>Hosting</h2>
+  <p>Netlify hosts the site and may log basic technical data, such as IP address and browser type, to deliver pages and resist abuse.</p>
+
+  <h2>How long we keep form messages</h2>
+  <p>We keep quote requests long enough to reply, to do the work if you proceed, and to keep ordinary business records. You can email <a href="mailto:{{email}}">{{email}}</a> and ask us to delete a message you sent. We will delete it unless we need to keep it for a legal or security reason.</p>
+
+  <h2>Sharing</h2>
+  <p>We share information with the services above only so they can host the site, deliver the form, or measure visits. We may also disclose information if the law requires it.</p>
+
+  <h2>Security</h2>
+  <p>No email and no website transmission is perfectly secure. Do not send sensitive secrets through the form.</p>
+
+  <h2>Contact</h2>
+  <p>Privacy questions go to <a href="mailto:{{email}}">{{email}}</a>.</p>
+</article>

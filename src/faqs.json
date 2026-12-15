@@ -1,0 +1,188 @@
+[
+  {
+    "id": "prices",
+    "group": "main",
+    "q": "What do the three prices include?",
+    "a": "Starter is {{price.starter}} for one page: services, service area, a gallery, a quote form, a click-to-call button that uses your number, and basic SEO. Pro is {{price.pro}} for up to six pages, with separate service pages, a gallery, about, contact, a title and description on each page, LocalBusiness schema, a sitemap, and Google Business Profile setup help. Premium is {{price.premium}} for up to 15 pages. It adds city or service-area pages, FAQs, Search Console setup, and a launch checklist. The full list is on [the pricing page](/pricing/)."
+  },
+  {
+    "id": "care-required",
+    "group": "main",
+    "q": "Is the care plan required?",
+    "a": "No. You can launch on Starter, Pro, or Premium and stop there. The care plan is {{price.care}} a month if you want hosting help, small edits, a check of forms and links, and two Google Business Profile posts a month."
+  },
+  {
+    "id": "timeline",
+    "group": "main",
+    "q": "How long does the first draft take?",
+    "a": "The first draft is ready within 7 days after two things are done: the deposit is paid, and you have sent your services, service area, photos, logo, and the contact details that should appear on the site."
+  },
+  {
+    "id": "materials",
+    "group": "main",
+    "q": "What do I need to send?",
+    "a": "Send the services you want listed, the towns you serve or the shop address you want public, photos you have permission to use, your logo if you have one, the phone number and email for the site, and any booking link you already use. Rough notes are fine."
+  },
+  {
+    "id": "technical",
+    "group": "main",
+    "q": "Do I need to be technical?",
+    "a": "No. When a step needs a login, we tell you what to open. Your domain, hosting, and Google account stay in your name."
+  },
+  {
+    "id": "domain",
+    "group": "main",
+    "q": "What if I do not have a domain or hosting?",
+    "a": "You can start without them. We will point you to a registrar and a host. Those bills stay in your name and are not part of the package price. The care plan includes help with hosting. It does not pay the hosting bill."
+  },
+  {
+    "id": "booking",
+    "group": "main",
+    "q": "Can you connect the booking tool I already use?",
+    "a": "Yes, when the tool gives you a link or an embed. That includes Booksy, Square, GlossGenius, Calendly, and Jobber, if your account can share a public link. If it cannot, we will say so before you pay the balance."
+  },
+  {
+    "id": "existing",
+    "group": "main",
+    "q": "Can you use my current site, logo, and photos?",
+    "a": "Yes. We can use your current logo, photos, and service list. Photos should be ones you took, or ones you have permission to publish."
+  },
+  {
+    "id": "revisions",
+    "group": "main",
+    "q": "How many changes are included?",
+    "a": "One revision round is included. Send the changes in one pass: wording, photos, and layout notes together. Another round can be quoted if you need it."
+  },
+  {
+    "id": "guarantees",
+    "group": "main",
+    "q": "Do you guarantee calls, rankings, or a certain number of jobs?",
+    "a": "No. The site is built so a customer can see the work, the area, and how to ask for a quote. That does not promise a ranking, a click total, or a full calendar."
+  },
+  {
+    "id": "who",
+    "group": "main",
+    "q": "Is this for mobile detailers, shops, or both?",
+    "a": "Both. Mobile detailers and shops in the United States use the same price list. A one-person business and a small shop are billed the same way. The number of pages is what changes the price."
+  },
+  {
+    "id": "example",
+    "group": "main",
+    "q": "Where can I see a real site you built?",
+    "a": "SEI Auto Detailing in Warwick, Rhode Island. The live site is [seiautodetailing.com](https://www.seiautodetailing.com). It is a client site. There is no quote from them on this website. Other outlines on the examples page are samples, and they are labeled that way."
+  },
+  {
+    "id": "contact",
+    "group": "main",
+    "q": "How do I reach you?",
+    "a": "Email [{{email}}](mailto:{{email}}) or use the [quote form](/contact/). We reply by email. This studio does not take project calls, and there is no phone number to book with."
+  },
+  {
+    "id": "cancel-care",
+    "group": "main",
+    "q": "What happens if I stop the care plan?",
+    "a": "The website stays yours. Posts and edit help stop at the end of the month you have paid. Your domain and hosting accounts stay in your name either way."
+  },
+  {
+    "id": "payments",
+    "group": "main",
+    "q": "How do payments work?",
+    "a": "Half the package price is due to start. The rest is due before the site goes live. The care plan, if you add it, is billed monthly and is separate from the build."
+  },
+  {
+    "id": "phone-on-site",
+    "group": "main",
+    "q": "Will you put a phone number on my site?",
+    "a": "Yes, if you want customers to call you. The button uses your business number. It is not a line to Auto Detailing Sites."
+  },
+  {
+    "id": "one-page-enough",
+    "group": "guide",
+    "q": "Is a one-page site enough for a mobile detailer?",
+    "a": "Often, yes, if you offer a short list of services in one area and you need a place to send people from Google and Instagram. Add pages when each service needs its own explanation, or when you want a page for each town you really serve. [Starter, Pro, and Premium](/pricing/) follow that split."
+  },
+  {
+    "id": "list-prices",
+    "group": "guide",
+    "q": "Should I list prices on the website?",
+    "a": "List them if you will honor them. A from-price works when the final number depends on the vehicle. If every job is quoted, say that in one sentence. A missing price is better than a price you do not mean."
+  },
+  {
+    "id": "same-photos",
+    "group": "guide",
+    "q": "Can I use the same photos on Instagram and the site?",
+    "a": "Yes. Use the same real jobs in both places. On the site, add a few words about the service. Do not use a stock photo and let people think it is your work."
+  },
+  {
+    "id": "ads-first",
+    "group": "guide",
+    "q": "Should I run ads before I have a website?",
+    "a": "Not usually. If the page people land on does not show services, area, and a way to ask for a quote, you pay to send them somewhere unclear. Get the Google Business Profile and the site sorted first. Ads can wait."
+  },
+  {
+    "id": "need-blog",
+    "group": "guide",
+    "q": "Do I need a blog to get detailing customers?",
+    "a": "No. A blog you will not update does not book details. A clear service list, real photos, and a Google Business Profile that matches the site matter more. Publish a page when you have something specific to say."
+  },
+  {
+    "id": "what-first",
+    "group": "guide",
+    "q": "What should I fix first, the website or the Google listing?",
+    "a": "If people already search your town plus detailing, start with the Google Business Profile. Then make the website match it: same business name, same services, same towns. After that, ask recent customers for a review, and only for jobs you know went well."
+  },
+  {
+    "id": "home-address",
+    "group": "guide",
+    "q": "Should a mobile detailer show a home address?",
+    "a": "No, not if you do not want customers at the house. Use a service area on the Google profile and list towns on the website. A shop that customers visit should show that shop address. Hide a home address on the profile if Google gives you that option."
+  },
+  {
+    "id": "post-often",
+    "group": "guide",
+    "q": "How often should I post on the Google profile?",
+    "a": "Two posts a month is enough to show the profile is active. A finished car, or a short note about the season, is plenty. The optional care plan includes two posts a month, and you still approve the words. The profile stays in your Google account."
+  },
+  {
+    "id": "reviews-where",
+    "group": "guide",
+    "q": "Do reviews on the website replace Google reviews?",
+    "a": "No. Ask for the Google review. That is the one people see beside the map. You can also show a few real Google reviews on the site, copied accurately, with the name as it appears on Google. Do not write reviews yourself, and do not buy them."
+  },
+  {
+    "id": "no-pro-photos",
+    "group": "guide",
+    "q": "What if I do not have professional photos?",
+    "a": "Use phone photos of finished work. Daylight, the whole car, and a closer shot of the part you fixed are enough. A plain photo of a real job is more useful than a sharp photo of a car you never touched."
+  },
+  {
+    "id": "page-per-service",
+    "group": "guide",
+    "q": "Do I need a separate page for every service?",
+    "a": "Not on day one. If you sell one package, keep it on the home page. If interior, exterior, and coating each raise different questions, give them a page. Pro is the build that adds those service pages, up to six pages in all."
+  },
+  {
+    "id": "home-on-site",
+    "group": "guide",
+    "q": "Should my home address be on the website?",
+    "a": "Only if customers are supposed to come there. A shop address belongs on the site. A home address does not, unless you want the public to visit. Mobile detailers can list the towns they drive to instead."
+  },
+  {
+    "id": "why-these-prices",
+    "group": "guide",
+    "q": "Why are these prices lower than a lot of agency quotes?",
+    "a": "The packages are narrow on purpose. They do not include a brand project, a photo shoot, or ad management. You are paying for the pages and setup listed on [the pricing page](/pricing/). A quote that bundles those other jobs is a different purchase, and it will cost more."
+  },
+  {
+    "id": "not-included",
+    "group": "guide",
+    "q": "What is not included in the price?",
+    "a": "The domain, the hosting bill, photography, and ads. Monthly edits are not included unless you add the care plan at {{price.care}} a month. A ranking or a set number of leads is not for sale here."
+  },
+  {
+    "id": "plan-required",
+    "group": "guide",
+    "q": "Do I have to keep paying every month?",
+    "a": "No. Pay for the build and launch. Edit the site yourself later if you want. The care plan is for detailers who would rather email small changes and have two Google Business Profile posts handled each month."
+  }
+]

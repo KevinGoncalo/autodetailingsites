@@ -1,0 +1,176 @@
+<template data-page>
+{
+  "path": "/",
+  "order": 1,
+  "title": "Websites for Auto Detailers | Auto Detailing Sites",
+  "description": "Sites for mobile detailers and shops. Starter $399, Pro $799, Premium $1,199. Optional care plan $49 a month. Prices are on the page.",
+  "cta": true,
+  "offers": true,
+  "extraHead": "<link rel=\"preload\" href=\"/assets/hero-detailing-wash-960.webp\" as=\"image\" type=\"image/webp\" media=\"(max-width: 879px)\" fetchpriority=\"high\"><link rel=\"preload\" href=\"/assets/hero-detailing-wash-1600.webp\" as=\"image\" type=\"image/webp\" media=\"(min-width: 880px)\" fetchpriority=\"high\">"
+}
+</template>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">A small studio</p>
+      <h1>Websites for auto detailers.</h1>
+      <p class="lede">The price is on the page. A one-page site is {{price.starter}}. A site with separate service pages is {{price.pro}}. A larger build, with city pages and a launch checklist, is {{price.premium}}.</p>
+      <div class="actions">
+        <a class="button" href="/pricing/">See pricing</a>
+        <a class="button button-ghost" href="/contact/">Request a quote</a>
+      </div>
+    </div>
+    <figure>
+      <div class="frame">
+        <picture>
+          <source media="(min-width: 880px)" srcset="/assets/hero-detailing-wash-1600.webp" type="image/webp">
+          <source srcset="/assets/hero-detailing-wash-960.webp" type="image/webp">
+          <img src="/assets/hero-detailing-wash.jpg" width="1600" height="1067" alt="A person in dark clothes brushing thick foam across the front of a black car in a shop bay." fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+      <figcaption>Shop photo, for atmosphere. It is not a client project.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="price-band" id="pricing" aria-labelledby="price-heading">
+  <div class="wrap">
+    <h2 id="price-heading" class="section-head">Three builds. No hidden price.</h2>
+    {{price-band}}
+    <p class="price-note">Optional care plan, {{price.care}} a month. Hosting help, small edits, a check that forms and links work, and two Google Business Profile posts a month. <a href="/pricing/#care">What the care plan includes</a>.</p>
+  </div>
+</section>
+
+<section class="section" id="demo">
+  <div class="wrap">
+    <p class="flag-solid">Client site</p>
+    <h2>SEI Auto Detailing, Warwick, RI</h2>
+    <div class="case">
+      <div class="case-shots">
+        <figure>
+          <div class="frame">
+            <picture>
+              <source srcset="/assets/sei-og-image-720.webp" type="image/webp">
+              <img src="/assets/sei-og-image.jpg" width="720" height="378" alt="Desktop view of the SEI Auto Detailing website, with the headline Professional Auto Detailing in Warwick, RI." loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </figure>
+        <figure class="shot-phone">
+          <div class="frame">
+            <picture>
+              <source srcset="/assets/sei-site-mobile-420.webp" type="image/webp">
+              <img src="/assets/sei-site-mobile.jpeg" width="420" height="747" alt="Phone view of the SEI Auto Detailing website, with buttons to request a quote and to call the business." loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </figure>
+      </div>
+      <div>
+        <p>This is a live site for a detailing business in Warwick, Rhode Island. It says what they do, where they work, and how to ask for a quote.</p>
+        <p>It is the client work we have to show. We are not attaching a quote from them, and we are not claiming a result number.</p>
+        <p><a href="https://www.seiautodetailing.com" target="_blank" rel="noopener noreferrer">seiautodetailing.com</a></p>
+        <p><a href="/examples/">See the sample outlines too</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="included">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What a customer should be able to do in a minute</h2>
+      <p>Each site starts from your services, your towns, and your photos. The job of the page is to answer the questions you already answer by text.</p>
+    </div>
+    <dl class="sheet">
+      <div>
+        <dt>See the services</dt>
+        <dd>Named the way a customer says them. Interior, exterior, ceramic coating, paint correction, or the short list you actually sell.</dd>
+      </div>
+      <div>
+        <dt>See where you work</dt>
+        <dd>The towns you drive to, or the shop address if people come to you. Not a list of cities you will never visit.</dd>
+      </div>
+      <div>
+        <dt>Look at real photos</dt>
+        <dd>Your jobs, with a line about what the service was. A stock photo is not presented as your work.</dd>
+      </div>
+      <div>
+        <dt>Ask for a quote</dt>
+        <dd>A form that asks for the vehicle, the service, and how to reach them. The form on your site is separate from the form on this one.</dd>
+      </div>
+      <div>
+        <dt>Tap to reach you</dt>
+        <dd>A click-to-call button that uses your business number, if you want customers to phone you. That number is yours, not ours.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How a build goes</h2>
+      <p>Same path for every package. The page count is what changes.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>You send a quote request</h3>
+        <p>Name a package, or say you are not sure. Add your current site if you have one.</p>
+      </li>
+      <li>
+        <h3>You send materials and a deposit</h3>
+        <p>Services, area, photos, logo, and the contact details for the site. Half the price starts the work.</p>
+      </li>
+      <li>
+        <h3>You get a first draft in 7 days</h3>
+        <p>The clock starts when the deposit is in and the materials are complete. Then one round of changes.</p>
+      </li>
+      <li>
+        <h3>You pay the rest, and the site goes live</h3>
+        <p>We point the domain, test the form and the buttons, and hand you the site. Accounts stay in your name.</p>
+      </li>
+    </ol>
+    <p><a href="/how-it-works/">The full sequence</a></p>
+  </div>
+</section>
+
+<section class="section" id="guides">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Notes for detailers</h2>
+      <p>Short guides on the decisions that come up before anyone talks about fonts.</p>
+    </div>
+    <ul class="index-list">
+      <li>
+        <a href="/guides/website-for-auto-detailing-business/">Website for an auto detailing business</a>
+        <p>What the site is for, and when one page is enough.</p>
+      </li>
+      <li>
+        <a href="/guides/what-a-detailing-website-should-include/">What a detailing website should include</a>
+        <p>A checklist of the pieces worth having on day one.</p>
+      </li>
+      <li>
+        <a href="/guides/google-business-profile-for-detailers/">Google Business Profile for detailers</a>
+        <p>How the listing and the website should say the same thing.</p>
+      </li>
+      <li>
+        <a href="/guides/more-detailing-customers-online/">How to get more detailing customers online</a>
+        <p>What to fix before you spend money on ads.</p>
+      </li>
+      <li>
+        <a href="/guides/detailing-website-cost/">How much a detailing website costs</a>
+        <p>What changes the price, including the prices on this site.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>A few questions</h2>
+      <p>The longer list is on the <a href="/faq/">FAQ page</a>.</p>
+    </div>
+    {{faq:prices,contact,example}}
+  </div>
+</section>

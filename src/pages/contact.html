@@ -1,0 +1,81 @@
+<template data-page>
+{
+  "path": "/contact/",
+  "order": 6,
+  "title": "Request a Quote | Auto Detailing Sites",
+  "description": "Tell us about your detailing business. We reply by email. There is no phone line for booking a project.",
+  "cta": false,
+  "crumbs": [
+    { "href": "/", "label": "Home" },
+    { "href": "/contact/", "label": "Request a quote" }
+  ]
+}
+</template>
+
+<section class="page-intro">
+  <div class="wrap">
+    {{crumbs}}
+    <div class="contact-grid">
+      <div>
+        <p class="kicker">Contact</p>
+        <h1>Request a quote.</h1>
+        <p class="lede">Email <a href="mailto:{{email}}">{{email}}</a> or use the form. We reply by email. We do not book projects by phone, and this studio does not publish a phone number.</p>
+        <p>Name the package if you know it. Starter is {{price.starter}}, Pro is {{price.pro}}, and Premium is {{price.premium}}. The care plan is {{price.care}} a month, and you can ask about it without adding it.</p>
+        <p>If you already have a site, send the address. If you do not, leave that field blank.</p>
+        <p class="note">Prices and what they include are on the <a href="/pricing/">pricing page</a>.</p>
+      </div>
+      <form class="form" name="website-review" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="company_website">
+        <input type="hidden" name="form-name" value="website-review">
+        <input type="hidden" name="form-location" value="contact">
+        <input type="hidden" name="subject" value="New quote request from autodetailingsites.com">
+        <p class="hp" aria-hidden="true">
+          <label>Company website <input name="company_website" tabindex="-1" autocomplete="off" maxlength="200"></label>
+        </p>
+        <div class="field">
+          <label for="name">Name (required)</label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required>
+        </div>
+        <div class="field">
+          <label for="business-name">Business name (required)</label>
+          <input id="business-name" name="business-name" type="text" autocomplete="organization" maxlength="120" required>
+        </div>
+        <div class="field">
+          <label for="email">Email (required)</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" required>
+        </div>
+        <div class="field">
+          <label for="website-url">Current website</label>
+          <input id="website-url" name="website-url" type="url" inputmode="url" autocomplete="url" placeholder="https://" maxlength="200">
+          <span class="hint">Optional. Leave blank if you do not have one.</span>
+        </div>
+        <div class="field">
+          <label for="service-area">Town or service area</label>
+          <input id="service-area" name="service-area" type="text" maxlength="160">
+          <span class="hint">Optional. The place you want the site to mention.</span>
+        </div>
+        <div class="field">
+          <label for="package">Package (required)</label>
+          <select id="package" name="package" required>
+            {{package-options}}
+          </select>
+        </div>
+        <label class="check">
+          <input type="checkbox" name="care-plan" value="Yes">
+          <span>I want to hear about the care plan ({{price.care}} a month).</span>
+        </label>
+        <div class="field">
+          <label for="business-phone">Your business phone</label>
+          <input id="business-phone" name="business-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40">
+          <span class="hint">Optional. Only if you want this number on your site for your customers. We do not use it to call you about the project.</span>
+        </div>
+        <div class="field">
+          <label for="improvement-message">Anything we should know?</label>
+          <textarea id="improvement-message" name="improvement-message" rows="4" maxlength="1000"></textarea>
+          <span class="hint">Optional. 1,000 characters at most.</span>
+        </div>
+        <button class="button" type="submit">Send the quote request</button>
+        <p class="form-note">We use this to reply about your site. We do not sell the form data. Read the <a href="/privacy/">privacy policy</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
