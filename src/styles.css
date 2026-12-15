@@ -426,8 +426,7 @@ a {
   max-width: 240px;
 }
 
-.device-phone img,
-.device-laptop img {
+.device-phone img {
   display: block;
   width: 100%;
   max-width: 100%;
@@ -436,23 +435,30 @@ a {
   object-position: top center;
 }
 
+.device-laptop picture {
+  display: block;
+  width: 100%;
+  line-height: 0;
+}
+
+.device-laptop img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: unset;
+  object-position: left top;
+}
+
 .device-phone img {
   border-radius: 1.15rem;
 }
 
 .device-laptop {
-  background: var(--panel);
+  background: var(--base);
   border: 1px solid var(--line-strong);
-  border-bottom: 0;
-  padding: 0.55rem 0.55rem 0;
-  overflow: hidden;
-}
-
-.device-chin {
-  height: 0.7rem;
-  margin: 0.45rem 0 0;
-  background: #c8c4bc;
-  border-top: 1px solid #0e1013;
+  padding: 0.55rem;
+  overflow: visible;
 }
 
 .section {
