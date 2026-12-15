@@ -34,6 +34,7 @@
   --sans: "Inter Tight", "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
   --wrap: 1120px;
+  --gutter: 1.375rem;
   color-scheme: dark;
 }
 
@@ -143,7 +144,7 @@ a {
 }
 
 .wrap {
-  width: min(var(--wrap), calc(100% - 1.5rem));
+  width: min(var(--wrap), calc(100% - 2 * var(--gutter)));
   margin-inline: auto;
 }
 
@@ -261,13 +262,14 @@ a {
   display: flex;
   align-items: flex-end;
   isolation: isolate;
-  overflow: hidden;
 }
 
 .hero-media {
   position: absolute;
   inset: 0;
   z-index: 0;
+  overflow: hidden;
+  contain: paint;
 }
 
 .hero-media img {
@@ -306,8 +308,10 @@ a {
   position: relative;
   z-index: 2;
   display: block;
+  box-sizing: border-box;
   padding: 5.5rem 0 1.5rem;
-  width: min(var(--wrap), calc(100% - 1.5rem));
+  width: min(var(--wrap), calc(100% - 2 * var(--gutter)));
+  margin-inline: auto;
   min-height: calc(100svh - 4.2rem);
 }
 
@@ -340,10 +344,10 @@ a {
 }
 
 .hero-phone {
-  width: min(170px, 46vw);
-  margin: 1.25rem 0 0 auto;
+  width: min(136px, 36vw);
+  margin: 1.25rem 1.4rem 0.4rem auto;
   transform: rotate(6deg);
-  transform-origin: 70% 80%;
+  transform-origin: center bottom;
 }
 
 .hero-phone figcaption {
@@ -398,21 +402,42 @@ a {
   font-weight: 500;
 }
 
+.stage > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.device-phone,
+.device-laptop,
+.hero-phone {
+  max-width: 100%;
+  min-width: 0;
+}
+
 .device-phone {
   background: #07080a;
   border: 1px solid var(--line-strong);
   border-radius: 1.6rem;
   padding: 0.55rem 0.45rem 0.7rem;
+  overflow: hidden;
 }
 
 .phone-cap {
   max-width: 240px;
 }
 
+.device-phone img,
+.device-laptop img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: top center;
+}
+
 .device-phone img {
   border-radius: 1.15rem;
-  width: 100%;
-  height: auto;
 }
 
 .device-laptop {
@@ -420,16 +445,12 @@ a {
   border: 1px solid var(--line-strong);
   border-bottom: 0;
   padding: 0.55rem 0.55rem 0;
-}
-
-.device-laptop img {
-  width: 100%;
-  height: auto;
+  overflow: hidden;
 }
 
 .device-chin {
   height: 0.7rem;
-  margin: 0.45rem -1.1rem 0;
+  margin: 0.45rem 0 0;
   background: #c8c4bc;
   border-top: 1px solid #0e1013;
 }
@@ -696,7 +717,7 @@ a {
 }
 
 .prose {
-  width: min(40rem, calc(100% - 1.5rem));
+  width: min(40rem, calc(100% - 2 * var(--gutter)));
   margin-inline: auto;
   padding-bottom: 2.5rem;
 }
@@ -904,10 +925,14 @@ textarea {
 
 .hp {
   position: absolute;
-  left: -10000px;
   width: 1px;
   height: 1px;
+  margin: -1px;
+  padding: 0;
   overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .narrow-top {
@@ -930,8 +955,18 @@ textarea {
 }
 
 @media (min-width: 800px) {
-  .wrap {
-    width: min(var(--wrap), calc(100% - 3rem));
+  :root {
+    --gutter: 1.5rem;
+  }
+
+  .wrap,
+  .hero-layout,
+  .prose {
+    width: min(var(--wrap), calc(100% - 2 * var(--gutter)));
+  }
+
+  .prose {
+    width: min(40rem, calc(100% - 2 * var(--gutter)));
   }
 
   .hero-layout {
@@ -942,9 +977,9 @@ textarea {
 
   .hero-phone {
     position: absolute;
-    right: 0;
+    right: 1.25rem;
     bottom: 1.75rem;
-    width: 220px;
+    width: 210px;
     margin: 0;
   }
 
