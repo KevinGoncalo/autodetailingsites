@@ -93,30 +93,90 @@ function renderFaqs(spec) {
   };
 }
 
-function priceBand() {
-  const items = ["starter", "pro", "premium"].map((key) => {
+function packageBoard() {
+  const care = money(config.prices.care.amount);
+  const cards = ["starter", "pro", "premium"].map((key, index) => {
     const item = config.prices[key];
-    return `<li><a href="/pricing/#${item.id}"><span>${escapeHtml(item.name)}</span><strong>${money(item.amount)}</strong><em>${escapeHtml(item.short)}</em></a></li>`;
-  }).join("");
-  return `<ul class="price-row">${items}</ul>`;
+    const raised = key === "pro" ? " board-raised" : "";
+    const badge = key === "pro" ? `<p class="recommend">Recommended</p>` : "";
+    const list = item.includes.map((line) => `<li>${escapeHtml(line)}</li>`).join("");
+    const num = String(index + 1).padStart(2, "0");
+    return `<article class="board${raised}" id="${item.id}">
+      <p class="mono-label">${num} / ${escapeHtml(item.name)}</p>
+      ${badge}
+      <h2>${escapeHtml(item.name)}</h2>
+      <p class="board-for">${escapeHtml(item.for)}</p>
+      <p class="board-price">${money(item.amount)}</p>
+      <p class="board-care">+ ${care}/mo care</p>
+      <ul>${list}</ul>
+      <p class="board-action"><a class="button" href="/contact/?package=${item.id}">Request ${escapeHtml(item.name)}</a></p>
+    </article>`;
+  }).join("\n");
+  return `<div class="menu-board">${cards}</div>
+    <p class="care-note">Care is optional. The price above it is the full build. Add care only if you want it.</p>`;
+}
+
+function priceBand() {
+  return packageBoard();
 }
 
 function pricingSections() {
-  return ["starter", "pro", "premium"].map((key) => {
-    const item = config.prices[key];
-    const list = item.includes.map((line) => `<li>${escapeHtml(line)}</li>`).join("");
-    return `<section class="offer" id="${item.id}">
-      <div class="offer-head">
-        <div>
-          <h2>${escapeHtml(item.name)}</h2>
-          <p class="offer-for">${escapeHtml(item.for)}</p>
-        </div>
-        <p class="offer-price">${money(item.amount)}</p>
-      </div>
-      <ul>${list}</ul>
-      <p><a class="button" href="/contact/?package=${item.id}">Request ${escapeHtml(item.name)}</a></p>
-    </section>`;
-  }).join("\n");
+  return packageBoard();
+}
+
+function quoteForm(location) {
+  return `<form class="form" name="website-review" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="company_website">
+    <input type="hidden" name="form-name" value="website-review">
+    <input type="hidden" name="form-location" value="${escapeHtml(location)}">
+    <input type="hidden" name="subject" value="New quote request from autodetailingsites.com">
+    <p class="hp" aria-hidden="true">
+      <label>Company website <input name="company_website" tabindex="-1" autocomplete="off" maxlength="200"></label>
+    </p>
+    <div class="field">
+      <label for="name-${escapeHtml(location)}">Name (required)</label>
+      <input id="name-${escapeHtml(location)}" name="name" type="text" autocomplete="name" maxlength="80" required>
+    </div>
+    <div class="field">
+      <label for="business-${escapeHtml(location)}">Business name (required)</label>
+      <input id="business-${escapeHtml(location)}" name="business-name" type="text" autocomplete="organization" maxlength="120" required>
+    </div>
+    <div class="field">
+      <label for="email-${escapeHtml(location)}">Email (required)</label>
+      <input id="email-${escapeHtml(location)}" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" required>
+    </div>
+    <div class="field">
+      <label for="website-${escapeHtml(location)}">Current website</label>
+      <input id="website-${escapeHtml(location)}" name="website-url" type="url" inputmode="url" autocomplete="url" placeholder="https://" maxlength="200">
+      <span class="hint">Optional. Leave blank if you do not have one.</span>
+    </div>
+    <div class="field">
+      <label for="area-${escapeHtml(location)}">Town or service area</label>
+      <input id="area-${escapeHtml(location)}" name="service-area" type="text" maxlength="160">
+      <span class="hint">Optional. The place you want the site to mention.</span>
+    </div>
+    <div class="field">
+      <label for="package-${escapeHtml(location)}">Package (required)</label>
+      <select id="package-${escapeHtml(location)}" name="package" required>
+        ${packageOptions()}
+      </select>
+    </div>
+    <label class="check">
+      <input type="checkbox" name="care-plan" value="Yes">
+      <span>I want to hear about the care plan (${money(config.prices.care.amount)} a month).</span>
+    </label>
+    <div class="field">
+      <label for="phone-${escapeHtml(location)}">Your business phone</label>
+      <input id="phone-${escapeHtml(location)}" name="business-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40">
+      <span class="hint">Optional. Only if you want this number on your site for your customers. We do not use it to call you about the project.</span>
+    </div>
+    <div class="field">
+      <label for="message-${escapeHtml(location)}">Anything we should know?</label>
+      <textarea id="message-${escapeHtml(location)}" name="improvement-message" rows="4" maxlength="1000"></textarea>
+      <span class="hint">Optional. 1,000 characters at most.</span>
+    </div>
+    <button class="button" type="submit">Send the quote request</button>
+    <p class="form-note">We use this to reply about your site. We do not sell the form data. Read the <a href="/privacy/">privacy policy</a>.</p>
+  </form>`;
 }
 
 function compareTable() {
@@ -167,6 +227,8 @@ function footerHtml() {
     { href: "/examples/", label: "Examples" },
     { href: "/how-it-works/", label: "How it works" },
     { href: "/faq/", label: "FAQ" },
+    { href: "/mobile-detailing-websites/", label: "Mobile detailing" },
+    { href: "/best-website-for-auto-detailers/", label: "Builders compared" },
     { href: "/contact/", label: "Request a quote" },
     { href: "/privacy/", label: "Privacy" },
     { href: "/terms/", label: "Terms" }
@@ -199,10 +261,14 @@ function footerHtml() {
 
 function closeHtml() {
   return `<section class="close" id="contact">
-    <div class="wrap">
-      <h2>Tell us which package fits. If you are not sure, say so.</h2>
-      <p>Email <a href="mailto:${escapeHtml(config.email)}">${escapeHtml(config.email)}</a> or use the quote form. We reply by email.</p>
-      <p class="actions"><a class="button" href="/contact/">Request a quote</a></p>
+    <div class="wrap close-grid">
+      <div>
+        <p class="mono-label">07 / NEXT</p>
+        <h2>Tell us which package fits.</h2>
+        <p>If you are not sure, say so. We reply by email.</p>
+        <p><a class="text-link" href="mailto:${escapeHtml(config.email)}">${escapeHtml(config.email)}</a></p>
+      </div>
+      ${quoteForm("close")}
     </div>
   </section>`;
 }
@@ -359,7 +425,7 @@ function shell({ meta, body, schema, faqNote }) {
     <meta name="description" content="${escapeHtml(meta.description)}">
     <link rel="canonical" href="${canonical}">
     <meta name="robots" content="${escapeHtml(robots)}">
-    <meta name="theme-color" content="#f4f0e7">
+    <meta name="theme-color" content="#0E1013">
     <meta property="og:type" content="${ogType}">
     <meta property="og:site_name" content="${escapeHtml(config.brand)}">
     <meta property="og:locale" content="en_US">
@@ -381,9 +447,8 @@ function shell({ meta, body, schema, faqNote }) {
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
-    <link rel="preload" href="/fonts/newsreader-600.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/newsreader-italic-500.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
     ${meta.extraHead || ""}
     <link rel="stylesheet" href="/styles.css?v=20261215">
     <script type="application/ld+json">${schema}</script>
@@ -434,6 +499,7 @@ function loadPages() {
       });
       body = body.replaceAll("{{price-band}}", priceBand());
       body = body.replaceAll("{{pricing-sections}}", pricingSections());
+      body = body.replaceAll("{{quote-form}}", quoteForm(meta.path === "/contact/" ? "contact" : "page"));
       body = body.replaceAll("{{compare-table}}", compareTable());
       body = body.replaceAll("{{package-options}}", packageOptions());
       body = body.replaceAll("{{crumbs}}", crumbsHtml(meta.crumbs));
@@ -467,8 +533,8 @@ function writeManifest() {
     short_name: "Detailing Sites",
     start_url: "/",
     display: "standalone",
-    background_color: "#f4f0e7",
-    theme_color: "#f4f0e7",
+    background_color: "#0E1013",
+    theme_color: "#0E1013",
     icons: [
       { src: "/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
       { src: "/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" }

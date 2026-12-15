@@ -111,13 +111,23 @@
     },
     {
       "href": "/guides/what-a-detailing-website-should-include/",
-      "label": "What a detailing website should include",
-      "summary": "A plain checklist of pages and pieces, and what can wait."
+      "label": "What makes a good detailing website",
+      "summary": "A plain checklist of what a customer needs on day one, what to add later, and what to leave off."
     },
     {
       "href": "/guides/detailing-website-cost/",
       "label": "How much a detailing website costs",
       "summary": "What changes the price, what our builds cost, and what is not included."
+    },
+    {
+      "href": "/mobile-detailing-websites/",
+      "label": "Websites for mobile detailers",
+      "summary": "Service area, town pages, a quote that asks where the job is, and what belongs on the site."
+    },
+    {
+      "href": "/best-website-for-auto-detailers/",
+      "label": "Best website for auto detailers",
+      "summary": "Wix, Squarespace, and booking-app sites compared with a done-for-you detailing site."
     }
   ]
 }

@@ -2,8 +2,8 @@
 {
   "path": "/pricing/",
   "order": 2,
-  "title": "Detailing Website Pricing | Auto Detailing Sites",
-  "description": "Starter $399, Pro $799, Premium $1,199. Optional care plan $49 a month. See what each detailing website build includes.",
+  "title": "Auto Detailing Website Pricing: $399, $799, $1,199",
+  "description": "Auto detailing website pricing. Starter $399, Pro $799, Premium $1,199. Optional care plan $49 a month. See what each build includes.",
   "cta": true,
   "offers": true,
   "crumbs": [
@@ -16,32 +16,27 @@
 <section class="page-intro">
   <div class="wrap">
     {{crumbs}}
-    <p class="kicker">Pricing</p>
-    <h1>Three website prices, listed in full.</h1>
-    <p class="lede">Starter is {{price.starter}}. Pro is {{price.pro}}. Premium is {{price.premium}}. The number is the full price of the build. Half is due to start. The rest is due before the site goes live.</p>
+    <p class="mono-label">04 / Price</p>
+    <h1>Auto detailing website pricing: $399, $799, $1,199</h1>
+    <p class="lede">Those are the full build prices. Half is due to start. The rest is due before the site goes live. The care add-on is {{price.care}} a month, and it is optional. <a href="/best-website-for-auto-detailers/">Compare this with Wix, Squarespace, and booking-app sites</a>.</p>
   </div>
 </section>
 
 <div class="wrap">
   {{pricing-sections}}
 
-  <section class="offer offer-optional" id="care">
-    <div class="offer-head">
-      <div>
-        <p class="flag">Optional</p>
-        <h2>Care plan</h2>
-        <p class="offer-for">You can launch without this. It is not a hosting bill, and it is not required to keep the site online.</p>
-      </div>
-      <p class="offer-price">{{price.care}} <span class="per">a month</span></p>
-    </div>
-    <ul>
+  <section class="specimen" id="care">
+    <p class="mono-label">Add-on</p>
+    <h2>Care, {{price.care}} a month</h2>
+    <p>You can launch without this. It is not a hosting bill, and it is not required to keep the site online. The line under each price is this add-on, not a second copy of the build.</p>
+    <ul class="checklist">
       <li>Hosting help</li>
       <li>Small text and photo edits</li>
       <li>A check that forms and links still work</li>
       <li>Two Google Business Profile posts a month</li>
     </ul>
     <p>The domain registration and the hosting invoice stay in your name. Stopping the plan does not take the website away. Posts and edit help stop at the end of the month you have paid.</p>
-    <p><a class="button button-ghost" href="/contact/?care=1">Ask about the care plan</a></p>
+    <p><a class="button" href="/contact/?care=1">Ask about the care plan</a></p>
   </section>
 </div>
 

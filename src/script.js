@@ -26,7 +26,7 @@
     });
   }
 
-  var select = document.querySelector("#package");
+  var select = document.querySelector('select[name="package"]');
   var params = new URLSearchParams(window.location.search);
   if (select) {
     var wanted = params.get("package");

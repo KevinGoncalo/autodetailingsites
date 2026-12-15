@@ -63,7 +63,7 @@
     "id": "who",
     "group": "main",
     "q": "Is this for mobile detailers, shops, or both?",
-    "a": "Both. Mobile detailers and shops in the United States use the same price list. A one-person business and a small shop are billed the same way. The number of pages is what changes the price."
+    "a": "Both. Mobile detailers and shops in the United States pay the same prices. A one-person business and a small shop are billed the same way. The number of pages is what changes the price."
   },
   {
     "id": "example",
@@ -170,8 +170,8 @@
   {
     "id": "why-these-prices",
     "group": "guide",
-    "q": "Why are these prices lower than a lot of agency quotes?",
-    "a": "The packages are narrow on purpose. They do not include a brand project, a photo shoot, or ad management. You are paying for the pages and setup listed on [the pricing page](/pricing/). A quote that bundles those other jobs is a different purchase, and it will cost more."
+    "q": "Why are the packages priced this way?",
+    "a": "The packages are narrow on purpose. They cover the pages and the setup on [the pricing page](/pricing/): the build, the revision round, and the launch checks for that package. They do not include a brand project, a photo shoot, or ad management. A quote that bundles those other jobs is a different purchase."
   },
   {
     "id": "not-included",
