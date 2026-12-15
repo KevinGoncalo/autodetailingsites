@@ -22,7 +22,6 @@ function escapeHtml(value) {
 
 const scalarTokens = {
   "{{brand}}": config.brand,
-  "{{email}}": config.email,
   "{{domain}}": config.domain,
   "{{instagram}}": config.instagram,
   "{{instagramHandle}}": config.instagramHandle,
@@ -239,8 +238,8 @@ function footerHtml() {
     <div class="wrap footer-grid">
       <div>
         <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>${escapeHtml(config.brand)}</a>
-        <p class="footer-blurb">Websites for auto detailers. A small studio. You can reach us by email or the quote form.</p>
-        <p><a href="mailto:${escapeHtml(config.email)}">${escapeHtml(config.email)}</a></p>
+        <p class="footer-blurb">Websites for auto detailers. A small studio. The quote form is how you reach us.</p>
+        <p><a href="/contact/">Request a quote</a></p>
         <p><a href="${escapeHtml(config.instagram)}" target="_blank" rel="noopener noreferrer">Instagram</a></p>
       </div>
       <div>
@@ -265,8 +264,7 @@ function closeHtml() {
       <div>
         <p class="mono-label">07 / NEXT</p>
         <h2>Tell us which package fits.</h2>
-        <p>If you are not sure, say so. We reply by email.</p>
-        <p><a class="text-link" href="mailto:${escapeHtml(config.email)}">${escapeHtml(config.email)}</a></p>
+        <p>Use the quote form. We reply by email.</p>
       </div>
       ${quoteForm("close")}
     </div>
@@ -324,7 +322,6 @@ function schemaFor(meta, faqItems) {
     "@id": `${config.domain}/#business`,
     name: config.brand,
     url: `${config.domain}/`,
-    email: config.email,
     image: `${config.domain}/og-image.jpg`,
     logo: {
       "@type": "ImageObject",
@@ -340,7 +337,7 @@ function schemaFor(meta, faqItems) {
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "quotes",
-      email: config.email,
+      url: `${config.domain}/contact/`,
       availableLanguage: "English",
       areaServed: "US"
     }
@@ -553,6 +550,9 @@ function validate(pages) {
     if (banned.test(html)) {
       const hit = html.match(banned);
       throw new Error(`Banned text in ${page.meta.path}: ${hit?.[0]}`);
+    }
+    if (/hello@|@autodetailingsites\.com|mailto:/i.test(html)) {
+      throw new Error(`Public email address still in ${page.meta.path}`);
     }
     if (emdash.test(html)) throw new Error(`Em dash found in ${page.meta.path}`);
     const title = html.match(/<title>([^<]*)<\/title>/)?.[1];

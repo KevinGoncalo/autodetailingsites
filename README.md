@@ -1,17 +1,17 @@
 # Auto Detailing Sites
 
-A multi-page site for [autodetailingsites.com](https://autodetailingsites.com). It is a small studio that sells websites to auto detailers. Prices, navigation, and the contact email live in `src/site.config.json`.
+A multi-page site for [autodetailingsites.com](https://autodetailingsites.com). It is a small studio that sells websites to auto detailers. Prices and navigation live in `src/site.config.json`.
 
 ## Edit
 
-1. Change prices, the public email, or the nav in `src/site.config.json`.
+1. Change prices or the nav in `src/site.config.json`.
 2. Change page copy in `src/pages/`.
 3. Change questions in `src/faqs.json`.
 4. Run `node build.mjs`. Output goes to `dist/`.
 
-Do not put a personal name, a home address, or a personal email in the repo. The public address is `hello@autodetailingsites.com`.
+Do not put a personal name, a home address, or any email address in the site. The quote form is the only contact path.
 
-The quote form keeps the Netlify form name `website-review`. In the Netlify dashboard, point the form notification at the studio inbox. That setting stays in Netlify, not in this repository.
+The quote form keeps the Netlify form name `website-review`. It posts to `/thank-you/` and uses a honeypot field named `company_website`. Form notification recipients are set in the Netlify dashboard, not in this repository.
 
 Google Analytics and the Meta pixel load only after a visitor scrolls, clicks, or types. The measurement IDs are in `src/script.js`.
 
