@@ -6,16 +6,15 @@
   "description": "Auto detailing website design for mobile detailers and shops. Starter $399, Pro $799, Premium $1,199. Optional care plan $49 a month.",
   "cta": true,
   "offers": true,
-  "extraHead": "<link rel=\"preload\" href=\"/assets/photos/hero-paint-800.webp\" as=\"image\" type=\"image/webp\" media=\"(max-width: 799px)\" fetchpriority=\"high\"><link rel=\"preload\" href=\"/assets/photos/hero-paint-1920.webp\" as=\"image\" type=\"image/webp\" media=\"(min-width: 800px)\" fetchpriority=\"high\">"
+  "extraHead": "<link rel=\"preload\" as=\"image\" type=\"image/webp\" imagesrcset=\"/assets/photos/hero-paint-480.webp 480w, /assets/photos/hero-paint-768.webp 768w, /assets/photos/hero-paint-1200.webp 1200w\" imagesizes=\"100vw\" fetchpriority=\"high\">"
 }
 </template>
 
 <section class="hero">
   <div class="hero-media">
     <picture>
-      <source type="image/avif" srcset="/assets/photos/hero-paint-800.avif 800w, /assets/photos/hero-paint-1280.avif 1280w, /assets/photos/hero-paint-1920.avif 1920w" sizes="100vw">
-      <source type="image/webp" srcset="/assets/photos/hero-paint-800.webp 800w, /assets/photos/hero-paint-1280.webp 1280w, /assets/photos/hero-paint-1920.webp 1920w" sizes="100vw">
-      <img src="/assets/photos/hero-paint.jpg" width="1600" height="988" alt="Close view of dark car paint with a hard light streak along the rear panel and a blurred wheel." fetchpriority="high" decoding="async">
+      <source type="image/webp" srcset="/assets/photos/hero-paint-480.webp 480w, /assets/photos/hero-paint-768.webp 768w, /assets/photos/hero-paint-1200.webp 1200w" sizes="100vw">
+      <img src="/assets/photos/hero-paint-768.webp" width="1200" height="741" alt="Close view of dark car paint with a hard light streak along the rear panel and a blurred wheel." fetchpriority="high" decoding="async">
     </picture>
     <span class="hero-sweep" aria-hidden="true"></span>
   </div>

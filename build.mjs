@@ -23,8 +23,6 @@ function escapeHtml(value) {
 const scalarTokens = {
   "{{brand}}": config.brand,
   "{{domain}}": config.domain,
-  "{{instagram}}": config.instagram,
-  "{{instagramHandle}}": config.instagramHandle,
   "{{year}}": String(config.year),
   "{{updated}}": config.updatedLabel,
   "{{price.starter}}": money(config.prices.starter.amount),
@@ -240,7 +238,6 @@ function footerHtml() {
         <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>${escapeHtml(config.brand)}</a>
         <p class="footer-blurb">Websites for auto detailers. A small studio. The quote form is how you reach us.</p>
         <p><a href="/contact/">Request a quote</a></p>
-        <p><a href="${escapeHtml(config.instagram)}" target="_blank" rel="noopener noreferrer">Instagram</a></p>
       </div>
       <div>
         <p class="footer-label">Pages</p>
@@ -333,7 +330,6 @@ function schemaFor(meta, faqItems) {
       name: "United States"
     },
     priceRange: `${money(config.prices.starter.amount)}-${money(config.prices.premium.amount)}`,
-    sameAs: [config.instagram],
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "quotes",
